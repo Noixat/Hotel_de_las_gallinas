@@ -1,0 +1,94 @@
+#encabezado {
+    border: none;
+    width: 100%;
+    table-layout: fixed;
+    background-color: #f7c873;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    margin-top: 24px;
+    margin-bottom: 32px;
+    padding: 12px 0;
+}
+#huevos_tabla {
+    background-color: #f6f1e7;
+    width: 60%;
+    table-layout: fixed;
+    margin: 0 auto;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 24px 0;
+}
+#encabezado td {
+    padding: 16px 24px;
+    font-weight: 600;
+    color: #4b3f2f;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-radius: 8px;
+}
+#encabezado td:hover {
+    background: #ffe5b4;
+}
+#huevos_tabla td {
+    text-align: center;
+    padding: 18px;
+}
+#huevos_tabla img {
+    width: 120px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.10);
+    transition: transform 0.2s;
+}
+#huevos_tabla img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+}
+body {
+    background-color: #ffe5b4; 
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#carrito {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    background: #fff8e1;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+    padding: 12px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: box-shadow 0.2s;
+}
+
+#carrito img {
+    width: 40px;
+    height: 40px;
+    display: block;
+}
+
+#carrito:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+
+.boton {
+    margin-top: 12px;
+    background: #f7c873;
+    color: #4b3f2f;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 1em;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.boton:hover {
+    background: #ffe5b4;
+    color: #a67c52;
+}
